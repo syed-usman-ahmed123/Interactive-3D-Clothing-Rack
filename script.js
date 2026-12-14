@@ -80,11 +80,17 @@ products.forEach((item) => {
   link.href = item.url;
   link.className = "cloth-item";
 
-  link.innerHTML = `
-        <img src="${item.sideImg}" alt="${item.title} Side View" class="cloth-img side-view" loading="lazy" />
-        <img src="${item.frontImg}" alt="${item.title} Front View" class="cloth-img front-view" loading="lazy" />
-       
-      `;
+link.innerHTML = `
+  <div class="cloth-visual">
+    <img src="${item.sideImg}"
+         alt="${item.title} Side View"
+         class="cloth-img side-view" />
+
+    <img src="${item.frontImg}"
+         alt="${item.title} Front View"
+         class="cloth-img front-view" />
+  </div>
+`;
 
 
   // Natural cloth movement on hover
