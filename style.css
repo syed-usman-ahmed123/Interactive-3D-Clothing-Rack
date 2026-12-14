@@ -82,7 +82,7 @@ body {
 
 .cloth-img {
   position: absolute;
-  top: 0;
+  top: var(--hook-offset, 0px);
   left: 50%;
   height: 410px;
   width: auto;

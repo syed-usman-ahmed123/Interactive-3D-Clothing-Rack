@@ -5,6 +5,7 @@ const products = [
     price: "$29.00",
     sideImg: "/assets/black-shrit-side.png",
     frontImg: "/assets/black-shrit-front.png",
+    hookOffset: 8,
     url: "#product-1"
   },
   {
@@ -12,6 +13,7 @@ const products = [
     price: "$32.00",
     sideImg: "/assets/vintage-green-side.png",
     frontImg: "/assets/vintage-green-front.png",
+    hookOffset: 6,
     url: "#product-2"
   },
   {
@@ -19,6 +21,7 @@ const products = [
     price: "$35.00",
     sideImg: "/assets/black-hoodie-side.png",
     frontImg: "/assets/black-hoodie-front.png",
+    hookOffset: 6,
     url: "#product-3"
   },
   {
@@ -26,13 +29,15 @@ const products = [
     price: "$30.00",
     sideImg: "/assets/zipper-hoodie-side.png",
     frontImg: "/assets/zipper-hoodie-front.png",
+    hookOffset: 11,
     url: "#product-4"
   },
   {
     title: "Streetwear Drop Tee",
     price: "$30.00",
-    sideImg: "/assets/biege-tshrit-side.png",
-    frontImg: "/assets/biege-tshrit-front.png",
+    sideImg: "/assets/marron-tshirt-side.png",
+    frontImg: "/assets/maroon-tshirt-front.png",
+    hookOffset: 9,
     url: "#product-5"
   },
   {
@@ -40,6 +45,7 @@ const products = [
     price: "$28.00",
     sideImg: "/assets/Grey_cotton_hoodie_side.png",
     frontImg: "/assets/Grey_hoodie_front.png",
+    hookOffset: 8,
     url: "#product-6"
   },
   {
@@ -47,6 +53,7 @@ const products = [
     price: "$30.00",
     sideImg: "/assets/pocket-side.png",
     frontImg: "/assets/pocket-front.png",
+    hookOffset: 8,
     url: "#product-7"
   },
   {
@@ -61,6 +68,7 @@ const products = [
     price: "$30.00",
     sideImg: "/assets/blue-tshirt-side.png",
     frontImg: "/assets/blue-tshrit-front.png",
+    hookOffset: -2,
     url: "#product-9"
   },
   {
@@ -68,6 +76,7 @@ const products = [
     price: "$30.00",
     sideImg: "/assets/Denim-side.png",
     frontImg: "/assets/denim-front.png",
+    hookOffset: 8,
     url: "#product-10"
   }
 ];
@@ -80,7 +89,12 @@ products.forEach((item) => {
   link.href = item.url;
   link.className = "cloth-item";
 
-link.innerHTML = `
+  link.style.setProperty(
+    "--hook-offset",
+    `${item.hookOffset || 0}px`
+  );
+
+  link.innerHTML = `
   <div class="cloth-visual">
     <img src="${item.sideImg}"
          alt="${item.title} Side View"
