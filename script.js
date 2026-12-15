@@ -3,79 +3,79 @@ const products = [
   {
     title: "Classic Black Tee",
     price: "$29.00",
-    sideImg: "/assets/black-shrit-side.png",
-    frontImg: "/assets/black-shrit-front.png",
+    sideImg: "/assets/black-shrit-side.webp",
+    frontImg: "/assets/black-shrit-front.webp",
     hookOffset: 8,
     url: "#product-1"
   },
   {
     title: "Essential Oversized Tee",
     price: "$32.00",
-    sideImg: "/assets/vintage-green-side.png",
-    frontImg: "/assets/vintage-green-front.png",
+    sideImg: "/assets/vintage-green-side.webp",
+    frontImg: "/assets/vintage-green-front.webp",
     hookOffset: 6,
     url: "#product-2"
   },
   {
     title: "Heavyweight Crewneck",
     price: "$35.00",
-    sideImg: "/assets/black-hoodie-side.png",
-    frontImg: "/assets/black-hoodie-front.png",
+    sideImg: "/assets/black-hoodie-side.webp",
+    frontImg: "/assets/black-hoodie-front.webp",
     hookOffset: 6,
     url: "#product-3"
   },
   {
     title: "Streetwear Drop Tee",
     price: "$30.00",
-    sideImg: "/assets/zipper-hoodie-side.png",
-    frontImg: "/assets/zipper-hoodie-front.png",
+    sideImg: "/assets/zipper-hoodie-side.webp",
+    frontImg: "/assets/zipper-hoodie-front.webp",
     hookOffset: 11,
     url: "#product-4"
   },
   {
     title: "Streetwear Drop Tee",
     price: "$30.00",
-    sideImg: "/assets/marron-tshirt-side.png",
-    frontImg: "/assets/maroon-tshirt-front.png",
+    sideImg: "/assets/marron-tshirt-side.webp",
+    frontImg: "/assets/maroon-tshirt-front.webp",
     hookOffset: 9,
     url: "#product-5"
   },
   {
     title: "Minimalist Boxy Tee",
     price: "$28.00",
-    sideImg: "/assets/Grey_cotton_hoodie_side.png",
-    frontImg: "/assets/Grey_hoodie_front.png",
+    sideImg: "/assets/Grey_cotton_hoodie_side.webp",
+    frontImg: "/assets/Grey_hoodie_front.webp",
     hookOffset: 8,
     url: "#product-6"
   },
   {
     title: "Streetwear Drop Tee",
     price: "$30.00",
-    sideImg: "/assets/pocket-side.png",
-    frontImg: "/assets/pocket-front.png",
+    sideImg: "/assets/pocket-side.webp",
+    frontImg: "/assets/pocket-front.webp",
     hookOffset: 8,
     url: "#product-7"
   },
   {
     title: "Streetwear Drop Tee",
     price: "$30.00",
-    sideImg: "/assets/blue-shrit-side.png",
-    frontImg: "/assets/blue-shrit-front.png",
+    sideImg: "/assets/blue-shrit-side.webp",
+    frontImg: "/assets/blue-shrit-front.webp",
     url: "#product-8"
   },
   {
     title: "Streetwear Drop Tee",
     price: "$30.00",
-    sideImg: "/assets/blue-tshirt-side.png",
-    frontImg: "/assets/blue-tshrit-front.png",
+    sideImg: "/assets/blue-tshirt-side.webp",
+    frontImg: "/assets/blue-tshrit-front.webp",
     hookOffset: -2,
     url: "#product-9"
   },
   {
     title: "Streetwear Drop Tee",
     price: "$30.00",
-    sideImg: "/assets/Denim-side.png",
-    frontImg: "/assets/denim-front.png",
+    sideImg: "/assets/Denim-side.webp",
+    frontImg: "/assets/denim-front.webp",
     hookOffset: 8,
     url: "#product-10"
   }
@@ -98,11 +98,15 @@ products.forEach((item) => {
   <div class="cloth-visual">
     <img src="${item.sideImg}"
          alt="${item.title} Side View"
-         class="cloth-img side-view" />
+         class="cloth-img side-view"
+         loading="eager"
+           />
 
     <img src="${item.frontImg}"
          alt="${item.title} Front View"
-         class="cloth-img front-view" />
+         class="cloth-img front-view"
+         loading="eager"
+            />
   </div>
 `;
 

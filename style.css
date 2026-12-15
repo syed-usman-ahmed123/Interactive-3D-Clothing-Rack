@@ -40,6 +40,25 @@ body {
   display: block;
 }
 
+.rod-cap {
+  position: absolute;
+  top: 4px;
+  width: 14px;
+  height: 20px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #4e4b3f 0%, #9b9784 30%, #7C7865 65%, #3e3c32 100%);
+  box-shadow: 0 3px 5px rgba(31, 30, 24, 0.25);
+  z-index: 6;
+}
+
+.rod-cap--left {
+  left: 0;
+}
+
+.rod-cap--right {
+  right: 0;
+}
+
 /* Clothes Container */
 .clothes-track {
   display: flex;
@@ -77,7 +96,7 @@ body {
   inset: 0;
   transform-style: preserve-3d;
   transform-origin: 50% 24px;
-  transition: transform 850ms cubic-bezier(.22,.75,.2,1);
+  transition: transform 850ms cubic-bezier(.22, .75, .2, 1);
 }
 
 .cloth-img {
@@ -322,13 +341,23 @@ body {
 
 
 /* responsive */
+
+/* Tablet */
 @media (max-width: 900px) {
+  .rack-section {
+    margin: 35px 0;
+    padding: 15px 0;
+  }
+
   .clothes-track {
+    justify-content: flex-start;
     overflow-x: auto;
-    justify-content: flex-end;
+    overflow-y: hidden;
     margin-top: -45px;
-    padding-bottom: 40px;
+    padding: 0 20px 35px;
     scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
   }
 
   .clothes-track::-webkit-scrollbar {
@@ -336,7 +365,7 @@ body {
   }
 
   .cloth-item {
-    width: 95px;
+    width: 90px;
     height: 350px;
   }
 
@@ -346,6 +375,59 @@ body {
 
   .cloth-item:hover,
   .cloth-item.active {
-    width: 240px;
+    width: 230px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .rack-section {
+    margin: 25px 0;
+    padding: 10px 0;
+  }
+
+  .rack-wrapper {
+    padding-top: 8px;
+  }
+
+  .clothes-track {
+    margin-top: -40px;
+    padding: 0 15px 30px;
+  }
+
+  .cloth-item {
+    width: 76px;
+    height: 310px;
+  }
+
+  .cloth-img {
+    height: 260px;
+  }
+
+  .cloth-item:hover,
+  .cloth-item.active {
+    width: 205px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+  .clothes-track {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .cloth-item {
+    width: 68px;
+    height: 285px;
+  }
+
+  .cloth-img {
+    height: 235px;
+  }
+
+  .cloth-item:hover,
+  .cloth-item.active {
+    width: 185px;
   }
 }
