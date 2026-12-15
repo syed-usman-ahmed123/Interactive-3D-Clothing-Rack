@@ -99,13 +99,14 @@ products.forEach((item) => {
     <img src="${item.sideImg}"
          alt="${item.title} Side View"
          class="cloth-img side-view"
-         loading="eager"
+          loading="eager"
+         fetchpriority="high"
            />
 
     <img src="${item.frontImg}"
          alt="${item.title} Front View"
          class="cloth-img front-view"
-         loading="eager"
+             loading="lazy"
             />
   </div>
 `;
